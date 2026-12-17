@@ -1,0 +1,12 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "workers": {
+      "$uid": {
+        ".read": "auth != null && auth.uid == 'nwUYYtZcLJOAg2qXKuyvX3t3jvq2'",
+        ".write": "auth != null && auth.uid == 'nwUYYtZcLJOAg2qXKuyvX3t3jvq2'"
+      }
+    }
+  }
+}

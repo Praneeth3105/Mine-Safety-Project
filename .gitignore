@@ -1,0 +1,5 @@
+venv/
+# config.json
+# esp32/MineSafety/secrets.h
+readings.csv
+__pycache__/

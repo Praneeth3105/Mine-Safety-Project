@@ -1,0 +1,6 @@
+#define WIFI_SSID "OnePlus Nord CE 2 Lite 5G"
+#define WIFI_PASSWORD "AKTM@2231"
+#define API_KEY "AIzaSyAabtFwkerIlC0kL3PKbGCfpkTuMmPWhTc"
+#define DB_URL "https://mine-33a06-default-rtdb.firebaseio.com"
+#define AUTH_EMAIL "muvvalapraneeth@gmail.com"
+#define AUTH_PASSWORD "AKTM@2231"
