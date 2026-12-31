@@ -1,18 +1,3 @@
-
-/*
-====================================================
-       MINE WORKER SAFETY MONITORING SYSTEM
-====================================================
-
-ESP32 + MQ2 + MQ135 + MPU6050 + Buzzer
-Firebase Authentication
-Firebase Realtime Database
-Machine Learning Dashboard
-Telegram Notifications through Python
-
-====================================================
-*/
-
 #include <WiFi.h>
 #include <WiFiClientSecure.h>
 #include <HTTPClient.h>
